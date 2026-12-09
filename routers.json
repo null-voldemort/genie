@@ -1,0 +1,142 @@
+[
+    {
+        "name": "ahmodpurgps",
+        "mac": "46:2B:4E:8D:AC:22",
+        "user": "55859@paceit",
+        "wan_ip": "101.1.16.234",
+        "lan_ip": "101.1.16.1",
+        "base_uptime": 67273,
+        "base_dl": 72677196947,
+        "base_ul": 20933462392
+    },
+    {
+        "name": "muhammadpurgps",
+        "mac": "52:5E:7B:B0:DF:55",
+        "user": "55885@paceit",
+        "wan_ip": "101.2.160.105",
+        "lan_ip": "101.2.167.1",
+        "base_uptime": 17235,
+        "base_dl": 11889183109,
+        "base_ul": 1221889281
+    },
+    {
+        "name": "toimurnogrgps",
+        "mac": "12:5E:7B:B0:DF:45",
+        "user": "56114@paceit",
+        "wan_ip": "102.38.238.70",
+        "lan_ip": "102.38.238.1",
+        "base_uptime": 43605,
+        "base_dl": 34554521228,
+        "base_ul": 16122866606
+    },
+    {
+        "name": "satparaschool",
+        "mac": "32:D6:F3:38:57:CD",
+        "user": "55995@paceit",
+        "wan_ip": "103.10.194.244",
+        "lan_ip": "103.10.195.1",
+        "base_uptime": 29576,
+        "base_dl": 52182029558,
+        "base_ul": 2947478922
+    },
+    {
+        "name": "uttormohailgps",
+        "mac": "2E:C5:E4:27:46:BC",
+        "user": "56068@paceit",
+        "wan_ip": "103.10.52.123",
+        "lan_ip": "103.10.55.1",
+        "base_uptime": 7719,
+        "base_dl": 65395667930,
+        "base_ul": 13386689907
+    },
+    {
+        "name": "shahapurgps",
+        "mac": "42:1A:3F:7C:9B:11",
+        "user": "55951@paceit",
+        "wan_ip": "103.100.232.44",
+        "lan_ip": "103.100.235.1",
+        "base_uptime": 18527,
+        "base_dl": 14130259900,
+        "base_ul": 9347526742
+    },
+    {
+        "name": "atlihaigps",
+        "mac": "26:A3:C6:05:24:9A",
+        "user": "56071@paceit",
+        "wan_ip": "103.100.92.90",
+        "lan_ip": "103.100.95.1",
+        "base_uptime": 10844,
+        "base_dl": 41113959680,
+        "base_ul": 8649432033
+    },
+    {
+        "name": "kurihaigps",
+        "mac": "22:92:B7:F4:13:89",
+        "user": "56072@paceit",
+        "wan_ip": "103.101.196.79",
+        "lan_ip": "103.101.199.1",
+        "base_uptime": 11548,
+        "base_dl": 64559810768,
+        "base_ul": 13951618831
+    },
+    {
+        "name": "agfoudschool",
+        "mac": "1E:81:A8:E3:02:78",
+        "user": "56074@paceit",
+        "wan_ip": "103.101.249.230",
+        "lan_ip": "103.101.251.1",
+        "base_uptime": 60838,
+        "base_dl": 39121558563,
+        "base_ul": 6317803371
+    },
+    {
+        "name": "hafizaligovt",
+        "mac": "1A:70:99:D2:F1:67",
+        "user": "56075@paceit",
+        "wan_ip": "103.101.253.86",
+        "lan_ip": "103.101.253.1",
+        "base_uptime": 17241,
+        "base_dl": 21840695576,
+        "base_ul": 8159224270
+    },
+    {
+        "name": "rosomoyhs",
+        "mac": "70:2A:D7:92:4E:C0",
+        "user": "56255@paceit",
+        "wan_ip": "103.101.53.119",
+        "lan_ip": "103.101.55.1",
+        "base_uptime": 8138,
+        "base_dl": 15114727675,
+        "base_ul": 1899241653
+    },
+    {
+        "name": "badarghatmodelhs",
+        "mac": "3E:09:20:6B:8A:F0",
+        "user": "55813@paceit",
+        "wan_ip": "103.101.98.195",
+        "lan_ip": "103.101.99.1",
+        "base_uptime": 16413,
+        "base_dl": 23967822557,
+        "base_ul": 1325299889
+    },
+    {
+        "name": "doragramcc",
+        "mac": "3A:F8:11:5A:79:EF",
+        "user": "55972@paceit",
+        "wan_ip": "103.102.136.190",
+        "lan_ip": "103.102.139.1",
+        "base_uptime": 46205,
+        "base_dl": 79298526579,
+        "base_ul": 15426671164
+    },
+    {
+        "name": "balagonjcollege",
+        "mac": "20:23:51:78:42:11",
+        "user": "55606@paceit",
+        "wan_ip": "103.102.204.99",
+        "lan_ip": "103.102.207.1",
+        "base_uptime": 80520,
+        "base_dl": 1175945344,
+        "base_ul": 675756804
+    }
+]
